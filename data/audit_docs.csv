@@ -1,0 +1,736 @@
+doc_id,company,year,process,risk_level,tags,text
+DOC-0001,Aster Biotech,2023,Revenue Recognition,Medium,"deprovisioning,itgc,no_issue","Company: Aster Biotech
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+- We observed 28 terminated users whose access was removed after 7+ days.
+
+Financial Note:
+Accounts Receivable increased 3% year-over-year. Bad debt expense increased 51% year-over-year.
+"
+DOC-0002,Aster Biotech,2023,Procure-to-Pay (P2P),Low,"control_failure,it_dependency,no_issue,p2p","Company: Aster Biotech
+Period: FY2023
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+- Duplicate invoice prevention control was disabled for 9 hours during a system upgrade.
+
+Financial Note:
+Operating expenses increased 14% year-over-year. Overtime costs increased due to production constraints.
+"
+DOC-0003,Aster Biotech,2023,IT General Controls (ITGC),Low,no_issue,"Company: Aster Biotech
+Period: FY2023
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+
+IT Note:
+Number of privileged accounts: 38. Number of late deprovisioned accounts: 11.
+"
+DOC-0004,Aster Biotech,2024,Revenue Recognition,Medium,"cutoff,manual_journal_entries,override","Company: Aster Biotech
+Period: FY2024
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2024, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- There were 17 manual journal entries posted within two days of period end without documented review.
+
+Financial Note:
+Accounts Receivable increased 28% year-over-year. Bad debt expense increased 44% year-over-year.
+"
+DOC-0005,Aster Biotech,2024,Procure-to-Pay (P2P),Low,"control_override,p2p","Company: Aster Biotech
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Three-way match was bypassed for 13 transactions due to urgent shipments.
+
+Financial Note:
+Operating expenses increased 8% year-over-year. Consulting fees increased due to a major systems implementation.
+"
+DOC-0006,Aster Biotech,2024,IT General Controls (ITGC),Medium,"approval,contract_controls,cutoff,manual_journal_entries,override","Company: Aster Biotech
+Period: FY2024
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- There were 19 manual journal entries posted within two days of period end without documented review.
+- Contract modifications were approved after execution in 12 cases.
+
+IT Note:
+Number of privileged accounts: 111. Number of late deprovisioned accounts: 14.
+"
+DOC-0007,Aster Biotech,2025,Revenue Recognition,Medium,"deprovisioning,itgc","Company: Aster Biotech
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- We observed 16 terminated users whose access was removed after 7+ days.
+
+Financial Note:
+Accounts Receivable increased 21% year-over-year. Bad debt expense increased 44% year-over-year.
+"
+DOC-0008,Aster Biotech,2025,Procure-to-Pay (P2P),Medium,"control_override,deprovisioning,itgc,p2p","Company: Aster Biotech
+Period: FY2025
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Three-way match was bypassed for 8 transactions due to urgent shipments.
+- We observed 30 terminated users whose access was removed after 7+ days.
+
+Financial Note:
+Operating expenses increased 19% year-over-year. Overtime costs increased due to production constraints.
+"
+DOC-0009,Aster Biotech,2025,IT General Controls (ITGC),Low,"cutoff,revenue_recognition","Company: Aster Biotech
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- We noted 9 exceptions where revenue was recognized prior to delivery evidence.
+
+IT Note:
+Number of privileged accounts: 26. Number of late deprovisioned accounts: 7.
+"
+DOC-0010,Cobalt Retail,2023,Revenue Recognition,Low,"cutoff,manual_journal_entries,override","Company: Cobalt Retail
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- There were 2 manual journal entries posted within two days of period end without documented review.
+
+Financial Note:
+Accounts Receivable increased 28% year-over-year. Bad debt expense increased 22% year-over-year.
+"
+DOC-0011,Cobalt Retail,2023,Procure-to-Pay (P2P),Medium,"cutoff,revenue_recognition","Company: Cobalt Retail
+Period: FY2023
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- We noted 29 exceptions where revenue was recognized prior to delivery evidence.
+
+Financial Note:
+Operating expenses increased 25% year-over-year. Consulting fees increased due to a major systems implementation.
+"
+DOC-0012,Cobalt Retail,2023,IT General Controls (ITGC),Low,"control_failure,it_dependency,p2p","Company: Cobalt Retail
+Period: FY2023
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Duplicate invoice prevention control was disabled for 13 hours during a system upgrade.
+
+IT Note:
+Number of privileged accounts: 73. Number of late deprovisioned accounts: 0.
+"
+DOC-0013,Cobalt Retail,2024,Revenue Recognition,Low,"approval,contract_controls","Company: Cobalt Retail
+Period: FY2024
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2024, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- Contract modifications were approved after execution in 0 cases.
+
+Financial Note:
+Accounts Receivable increased 33% year-over-year. Bad debt expense increased 43% year-over-year.
+"
+DOC-0014,Cobalt Retail,2024,Procure-to-Pay (P2P),Medium,"cutoff,manual_journal_entries,override","Company: Cobalt Retail
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- There were 16 manual journal entries posted within two days of period end without documented review.
+
+Financial Note:
+Operating expenses increased 27% year-over-year. Overtime costs increased due to production constraints.
+"
+DOC-0015,Cobalt Retail,2024,IT General Controls (ITGC),Medium,"control_override,p2p","Company: Cobalt Retail
+Period: FY2024
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Three-way match was bypassed for 24 transactions due to urgent shipments.
+
+IT Note:
+Number of privileged accounts: 96. Number of late deprovisioned accounts: 24.
+"
+DOC-0016,Cobalt Retail,2025,Revenue Recognition,Low,"cutoff,manual_journal_entries,override","Company: Cobalt Retail
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- There were 11 manual journal entries posted within two days of period end without documented review.
+
+Financial Note:
+Accounts Receivable increased 34% year-over-year. Bad debt expense increased 35% year-over-year.
+"
+DOC-0017,Cobalt Retail,2025,Procure-to-Pay (P2P),Low,"cutoff,revenue_recognition","Company: Cobalt Retail
+Period: FY2025
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- We noted 6 exceptions where revenue was recognized prior to delivery evidence.
+
+Financial Note:
+Operating expenses increased 11% year-over-year. Overtime costs increased due to production constraints.
+"
+DOC-0018,Cobalt Retail,2025,IT General Controls (ITGC),Low,"control_failure,it_dependency,no_issue,p2p","Company: Cobalt Retail
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Duplicate invoice prevention control was disabled for 10 hours during a system upgrade.
+- No issues were identified. Controls operated effectively throughout the period.
+
+IT Note:
+Number of privileged accounts: 40. Number of late deprovisioned accounts: 7.
+"
+DOC-0019,Nimbus Manufacturing,2023,Revenue Recognition,Medium,"control_failure,it_dependency,p2p","Company: Nimbus Manufacturing
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- Duplicate invoice prevention control was disabled for 21 hours during a system upgrade.
+
+Financial Note:
+Accounts Receivable increased 28% year-over-year. Bad debt expense increased 15% year-over-year.
+"
+DOC-0020,Nimbus Manufacturing,2023,Procure-to-Pay (P2P),Medium,"cutoff,revenue_recognition","Company: Nimbus Manufacturing
+Period: FY2023
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- We noted 30 exceptions where revenue was recognized prior to delivery evidence.
+
+Financial Note:
+Operating expenses increased 29% year-over-year. Consulting fees increased due to a major systems implementation.
+"
+DOC-0021,Nimbus Manufacturing,2023,IT General Controls (ITGC),Medium,"control_failure,deprovisioning,it_dependency,itgc,p2p","Company: Nimbus Manufacturing
+Period: FY2023
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- We observed 6 terminated users whose access was removed after 7+ days.
+- Duplicate invoice prevention control was disabled for 23 hours during a system upgrade.
+
+IT Note:
+Number of privileged accounts: 31. Number of late deprovisioned accounts: 13.
+"
+DOC-0022,Nimbus Manufacturing,2024,Revenue Recognition,Low,"deprovisioning,itgc,no_issue","Company: Nimbus Manufacturing
+Period: FY2024
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2024, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- We observed 1 terminated users whose access was removed after 7+ days.
+- No issues were identified. Controls operated effectively throughout the period.
+
+Financial Note:
+Accounts Receivable increased 32% year-over-year. Bad debt expense increased 55% year-over-year.
+"
+DOC-0023,Nimbus Manufacturing,2024,Procure-to-Pay (P2P),High,"approval,contract_controls,deprovisioning,itgc","Company: Nimbus Manufacturing
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- We observed 29 terminated users whose access was removed after 7+ days.
+- Contract modifications were approved after execution in 11 cases.
+
+Financial Note:
+Operating expenses increased -3% year-over-year. Travel spend increased materially in Q3.
+"
+DOC-0024,Nimbus Manufacturing,2024,IT General Controls (ITGC),Medium,"access_review,itgc,no_issue","Company: Nimbus Manufacturing
+Period: FY2024
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+- User access reviews were not performed for 15 applications in Q4.
+
+IT Note:
+Number of privileged accounts: 7. Number of late deprovisioned accounts: 11.
+"
+DOC-0025,Nimbus Manufacturing,2025,Revenue Recognition,Medium,"access_review,control_failure,it_dependency,itgc,p2p","Company: Nimbus Manufacturing
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- User access reviews were not performed for 30 applications in Q4.
+- Duplicate invoice prevention control was disabled for 1 hours during a system upgrade.
+
+Financial Note:
+Accounts Receivable increased 17% year-over-year. Bad debt expense increased 51% year-over-year.
+"
+DOC-0026,Nimbus Manufacturing,2025,Procure-to-Pay (P2P),Medium,"control_failure,it_dependency,p2p","Company: Nimbus Manufacturing
+Period: FY2025
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Duplicate invoice prevention control was disabled for 17 hours during a system upgrade.
+
+Financial Note:
+Operating expenses increased 17% year-over-year. Travel spend increased materially in Q3.
+"
+DOC-0027,Nimbus Manufacturing,2025,IT General Controls (ITGC),Medium,"deprovisioning,itgc","Company: Nimbus Manufacturing
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- We observed 28 terminated users whose access was removed after 7+ days.
+
+IT Note:
+Number of privileged accounts: 56. Number of late deprovisioned accounts: 24.
+"
+DOC-0028,Orion Health,2023,Revenue Recognition,Medium,"approval,contract_controls","Company: Orion Health
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- Contract modifications were approved after execution in 34 cases.
+
+Financial Note:
+Accounts Receivable increased 38% year-over-year. Bad debt expense increased 29% year-over-year.
+"
+DOC-0029,Orion Health,2023,Procure-to-Pay (P2P),Medium,"access_review,itgc","Company: Orion Health
+Period: FY2023
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- User access reviews were not performed for 18 applications in Q4.
+
+Financial Note:
+Operating expenses increased 19% year-over-year. Consulting fees increased due to a major systems implementation.
+"
+DOC-0030,Orion Health,2023,IT General Controls (ITGC),Low,no_issue,"Company: Orion Health
+Period: FY2023
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+
+IT Note:
+Number of privileged accounts: 56. Number of late deprovisioned accounts: 23.
+"
+DOC-0031,Orion Health,2024,Revenue Recognition,Medium,"access_review,itgc","Company: Orion Health
+Period: FY2024
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2024, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- User access reviews were not performed for 17 applications in Q4.
+
+Financial Note:
+Accounts Receivable increased 30% year-over-year. Bad debt expense increased -10% year-over-year.
+"
+DOC-0032,Orion Health,2024,Procure-to-Pay (P2P),Medium,"control_override,cutoff,manual_journal_entries,override,p2p","Company: Orion Health
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Three-way match was bypassed for 8 transactions due to urgent shipments.
+- There were 16 manual journal entries posted within two days of period end without documented review.
+
+Financial Note:
+Operating expenses increased 9% year-over-year. Travel spend increased materially in Q3.
+"
+DOC-0033,Orion Health,2024,IT General Controls (ITGC),Medium,"access_review,control_failure,it_dependency,itgc,p2p","Company: Orion Health
+Period: FY2024
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Duplicate invoice prevention control was disabled for 12 hours during a system upgrade.
+- User access reviews were not performed for 17 applications in Q4.
+
+IT Note:
+Number of privileged accounts: 117. Number of late deprovisioned accounts: 10.
+"
+DOC-0034,Orion Health,2025,Revenue Recognition,Medium,"deprovisioning,itgc","Company: Orion Health
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- We observed 28 terminated users whose access was removed after 7+ days.
+
+Financial Note:
+Accounts Receivable increased 21% year-over-year. Bad debt expense increased -9% year-over-year.
+"
+DOC-0035,Orion Health,2025,Procure-to-Pay (P2P),Medium,"approval,contract_controls","Company: Orion Health
+Period: FY2025
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Contract modifications were approved after execution in 17 cases.
+
+Financial Note:
+Operating expenses increased 4% year-over-year. Consulting fees increased due to a major systems implementation.
+"
+DOC-0036,Orion Health,2025,IT General Controls (ITGC),Low,"control_override,p2p","Company: Orion Health
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Three-way match was bypassed for 8 transactions due to urgent shipments.
+
+IT Note:
+Number of privileged accounts: 43. Number of late deprovisioned accounts: 17.
+"
+DOC-0037,Vertex Logistics,2023,Revenue Recognition,Low,"control_failure,it_dependency,p2p","Company: Vertex Logistics
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- Duplicate invoice prevention control was disabled for 2 hours during a system upgrade.
+
+Financial Note:
+Accounts Receivable increased 7% year-over-year. Bad debt expense increased 45% year-over-year.
+"
+DOC-0038,Vertex Logistics,2023,Procure-to-Pay (P2P),Low,"approval,contract_controls","Company: Vertex Logistics
+Period: FY2023
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Contract modifications were approved after execution in 1 cases.
+
+Financial Note:
+Operating expenses increased 21% year-over-year. Overtime costs increased due to production constraints.
+"
+DOC-0039,Vertex Logistics,2023,IT General Controls (ITGC),High,"access_review,cutoff,itgc,manual_journal_entries,override","Company: Vertex Logistics
+Period: FY2023
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- There were 29 manual journal entries posted within two days of period end without documented review.
+- User access reviews were not performed for 16 applications in Q4.
+
+IT Note:
+Number of privileged accounts: 10. Number of late deprovisioned accounts: 2.
+"
+DOC-0040,Vertex Logistics,2024,Revenue Recognition,Low,"access_review,itgc","Company: Vertex Logistics
+Period: FY2024
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2024, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- User access reviews were not performed for 7 applications in Q4.
+
+Financial Note:
+Accounts Receivable increased 11% year-over-year. Bad debt expense increased 57% year-over-year.
+"
+DOC-0041,Vertex Logistics,2024,Procure-to-Pay (P2P),Low,no_issue,"Company: Vertex Logistics
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+
+Financial Note:
+Operating expenses increased 32% year-over-year. Consulting fees increased due to a major systems implementation.
+"
+DOC-0042,Vertex Logistics,2024,IT General Controls (ITGC),Low,"cutoff,deprovisioning,itgc,manual_journal_entries,override","Company: Vertex Logistics
+Period: FY2024
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- There were 0 manual journal entries posted within two days of period end without documented review.
+- We observed 9 terminated users whose access was removed after 7+ days.
+
+IT Note:
+Number of privileged accounts: 48. Number of late deprovisioned accounts: 11.
+"
+DOC-0043,Vertex Logistics,2025,Revenue Recognition,Low,no_issue,"Company: Vertex Logistics
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+
+Financial Note:
+Accounts Receivable increased 4% year-over-year. Bad debt expense increased -7% year-over-year.
+"
+DOC-0044,Vertex Logistics,2025,Procure-to-Pay (P2P),Medium,"approval,contract_controls,deprovisioning,itgc","Company: Vertex Logistics
+Period: FY2025
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Contract modifications were approved after execution in 23 cases.
+- We observed 2 terminated users whose access was removed after 7+ days.
+
+Financial Note:
+Operating expenses increased 27% year-over-year. Overtime costs increased due to production constraints.
+"
+DOC-0045,Vertex Logistics,2025,IT General Controls (ITGC),Medium,"approval,contract_controls","Company: Vertex Logistics
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Contract modifications were approved after execution in 20 cases.
+
+IT Note:
+Number of privileged accounts: 44. Number of late deprovisioned accounts: 15.
+"

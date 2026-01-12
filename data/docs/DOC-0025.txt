@@ -1,0 +1,16 @@
+Company: Nimbus Manufacturing
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- User access reviews were not performed for 30 applications in Q4.
+- Duplicate invoice prevention control was disabled for 1 hours during a system upgrade.
+
+Financial Note:
+Accounts Receivable increased 17% year-over-year. Bad debt expense increased 51% year-over-year.

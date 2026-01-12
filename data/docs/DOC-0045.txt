@@ -1,0 +1,15 @@
+Company: Vertex Logistics
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Contract modifications were approved after execution in 20 cases.
+
+IT Note:
+Number of privileged accounts: 44. Number of late deprovisioned accounts: 15.

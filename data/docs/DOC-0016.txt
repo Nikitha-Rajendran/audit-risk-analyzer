@@ -1,0 +1,15 @@
+Company: Cobalt Retail
+Period: FY2025
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2025, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- There were 11 manual journal entries posted within two days of period end without documented review.
+
+Financial Note:
+Accounts Receivable increased 34% year-over-year. Bad debt expense increased 35% year-over-year.

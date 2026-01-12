@@ -1,0 +1,16 @@
+Company: Aster Biotech
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+- We observed 28 terminated users whose access was removed after 7+ days.
+
+Financial Note:
+Accounts Receivable increased 3% year-over-year. Bad debt expense increased 51% year-over-year.

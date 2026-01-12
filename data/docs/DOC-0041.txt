@@ -1,0 +1,15 @@
+Company: Vertex Logistics
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- No issues were identified. Controls operated effectively throughout the period.
+
+Financial Note:
+Operating expenses increased 32% year-over-year. Consulting fees increased due to a major systems implementation.

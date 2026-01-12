@@ -1,0 +1,15 @@
+Company: Aster Biotech
+Period: FY2024
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- Three-way match was bypassed for 13 transactions due to urgent shipments.
+
+Financial Note:
+Operating expenses increased 8% year-over-year. Consulting fees increased due to a major systems implementation.

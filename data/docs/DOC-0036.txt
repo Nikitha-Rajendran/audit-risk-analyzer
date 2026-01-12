@@ -1,0 +1,15 @@
+Company: Orion Health
+Period: FY2025
+Process: IT General Controls (ITGC)
+
+Narrative:
+Access provisioning is handled by IT. Terminated user access should be removed within 24 hours.
+Controls:
+- Quarterly user access reviews by application owners.
+- MFA enabled for privileged accounts.
+
+Observations:
+- Three-way match was bypassed for 8 transactions due to urgent shipments.
+
+IT Note:
+Number of privileged accounts: 43. Number of late deprovisioned accounts: 17.

@@ -1,0 +1,15 @@
+Company: Orion Health
+Period: FY2023
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2023, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- Contract modifications were approved after execution in 34 cases.
+
+Financial Note:
+Accounts Receivable increased 38% year-over-year. Bad debt expense increased 29% year-over-year.

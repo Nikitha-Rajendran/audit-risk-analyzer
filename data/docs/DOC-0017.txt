@@ -1,0 +1,15 @@
+Company: Cobalt Retail
+Period: FY2025
+Process: Procure-to-Pay (P2P)
+
+Narrative:
+Vendor onboarding is centralized. Purchases above $5,000 require L2 approval; above $20,000 require L3 approval.
+Controls:
+- Duplicate invoice check in ERP prior to posting.
+- Three-way match required for goods receipts.
+
+Observations:
+- We noted 6 exceptions where revenue was recognized prior to delivery evidence.
+
+Financial Note:
+Operating expenses increased 11% year-over-year. Overtime costs increased due to production constraints.

@@ -1,0 +1,15 @@
+Company: Vertex Logistics
+Period: FY2024
+Process: Revenue Recognition
+
+Narrative:
+The company recognizes revenue upon delivery. During FY2024, the business introduced new bundled contracts and offered extended payment terms to certain customers.
+Controls:
+- Management review of revenue cut-off performed monthly.
+- System-enforced approval for contract modifications above $50,000.
+
+Observations:
+- User access reviews were not performed for 7 applications in Q4.
+
+Financial Note:
+Accounts Receivable increased 11% year-over-year. Bad debt expense increased 57% year-over-year.

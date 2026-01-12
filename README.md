@@ -60,6 +60,3 @@ Edit the query inside `src/risk_analyzer.py` or call `analyze_query()` from your
 python -m src.evaluate_prompts
 ```
 Outputs: `reports/prompt_eval.json`
-
-## Suggested resume bullet
-> Built an LLM-powered audit risk analysis system using OpenAI and LangChain to summarize financial documents, extract key risk indicators, and identify potential control weaknesses through prompt-engineered, evidence-backed RAG workflows.

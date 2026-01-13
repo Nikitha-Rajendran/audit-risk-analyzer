@@ -1,4 +1,4 @@
-# Project 1 — LLM-Powered Audit Risk Analyzer (OpenAI + LangChain)
+# Project 1 — LLM-Powered Audit Risk Analyzer
 
 This project builds an end-to-end **GenAI risk screening tool** for Audit & Assurance:
 - Ingest audit-style documents
@@ -6,7 +6,7 @@ This project builds an end-to-end **GenAI risk screening tool** for Audit & Assu
 - Retrieve relevant excerpts (RAG)
 - Use prompt-engineered LLM calls to produce **structured, evidence-backed** risk outputs
 
-## Why this is relevant to Deloitte
+## Why
 Audit teams review long narratives (controls, observations, notes). This tool:
 - Summarizes key facts
 - Flags risk indicators and control gaps
